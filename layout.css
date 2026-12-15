@@ -1,8 +1,5 @@
 
-section {
-	padding: 84px 0px;
-}
-
+/* CONTAINERS */
 
 .container {
 	display: block;
@@ -14,6 +11,9 @@ section {
 .container-full {
 	width: 100%;
 }
+
+
+/* ROW & CLASSES */
 
 .row {
 	display: flex; /* if just flex, there will be no wrap and content will go off the page */
@@ -43,6 +43,8 @@ section {
 }
 
 
+/* COLUMNS */
+
 .col {
 	flex-grow: 1;
 	flex-shrink: 1;
@@ -52,7 +54,7 @@ section {
 }
 
 .col-lg-1 {
-	flex: 0 0 8.33;
+	flex: 0 0 8.33%;
 	max-width: 8.33%;
 }
 
@@ -112,14 +114,14 @@ section {
 }
 
 
-/* ----------------------*/
-/* ------- Mobile -------*/
-/* ----------------------*/
+/* ------------------- */
+/* ----- MOBILE ------ */
+/* ------------------- */
 
 @media screen and (max-width: 478px) {
 
 	.col-sm-1 {
-		flex: 0 0 8.33;
+		flex: 0 0 8.33%;
 		max-width: 8.33%;
 	}
 
@@ -178,9 +180,10 @@ section {
 		max-width: 100%;
 	}
 
+	.col-sm-0 {
+		flex: 0 0 0%;
+		max-width: 0;
+		padding: 0;
+	}
+
 }
-
-
-
-
-
