@@ -4,310 +4,403 @@
 
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Home | Crankpots Ceramic Studios</title>
-
-	<!-- INTERNAL STYLES -->
-	<style>
-		
-	</style>
+	<meta name="description" content="Edmonton's paint-your-own ceramics studio on Whyte Avenue. Walk-ins welcome.">
+	<title>Crankpots Ceramic Studio | Paint Your Own Pottery in Edmonton</title>
 
 	<!-- STYLES -->
 	<link rel="stylesheet" type="text/css" href="normalize.css">
-
 	<link rel="stylesheet" type="text/css" href="layout.css">
-
 	<link rel="stylesheet" type="text/css" href="style.css">
 
 	<!-- FONTS -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 
 </head>
-
-
 <body>
-	<div class="u-overflow-hidden"><!-- OPEN PAGE WRAPPER -->
-		
+	<div class="page-wrapper"><!-- OPEN PAGE WRAPPER -->
+
 		<header>
+
 			<nav class="nav">
+
 				<div class="container"><!-- CONTAINER -->
 
 					<div class="row row-align-center"><!-- ROW -->
 
-						<div class="col col-lg-2 col-sm-6"><!-- COL -->
-							<!-- LOGO -->
-							<a href="index.html"><img src="images/logo.svg" class="logo"></a>
-						</div><!-- col ends -->	
-
-						<div class="col col-lg-8 u-sm-none"><!-- COL -->
-							<!-- MENU -->
-							<ul class="nav-menu">
-								<li> <a href="index.html"> Home </a> </li>
-								<li> <a href="pricing.html"> Pricing </a> </li>
-								<li> <a href="parties-groups.html"> Parties & Groups </a> </li>
-								<li> Events </li>
-								<li> <a href="visit-us.html"> Visit Us </a> </li>
+						<div class="col col-lg-4 col-sm-0"><!-- MENU -->
+							<ul class="nav-menu" id="main-menu">
+								<li><a href="index.html" class="nav-page current">Home</a></li>
+								
+								<li><a href="pricing.html" class="nav-page">Pricing</a></li>
+								
+								<li><a href="parties-groups.html" class="nav-page">Parties & Groups</a></li>
+								
+								<li><a href="visit-us.html" class="nav-page">Visit Us</a></li>
 							</ul>
-						</div><!-- col ends -->	
+						</div><!-- NAV MENU ENDS-->
 
-						<div class="col col-lg-2 u-sm-none"><!-- COL -->	
-							<!-- CTA BUTTON (call to action) -->
-							<a class="nav-button" href="contact.html">Book A Visit</a>
-						</div><!-- col ends -->		
-						
-						<div class="col">
-							<div class="hamburger"><!-- HAMBURGER MENU -->
-								<svg width="32" height="18" viewBox="0 0 32 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-									<rect width="32" height="2" fill="#FFF4E2"/>
-									<rect width="32" height="2" transform="translate(0 8)" fill="#FFF4E2"/>
-									<rect width="32" height="2" transform="translate(0 16)" fill="#FFF4E2"/>
+
+						<div class="col col-lg-2 col-sm-6"><!-- LOGO -->
+							<a href="index.html"><img src="images/logo.svg" alt="Crankpots Ceramic Studio" class="logo"></a>
+						</div>
+
+						<div class="col col-lg-4 u-sm-none"><!-- SOCIAL ICONS -->
+							<div class="nav-icons">
+								<img src="images/icon-facebook.svg" alt="Facebook">
+								<img src="images/icon-instagram.svg" alt="Instagram">
+							</div>
+						</div>
+
+						<div class="col col-lg-2 u-sm-none u-text-right"><!-- CTA BUTTON -->
+							<a href="visit-us.html" class="button button-teal">Book A Visit</a>
+						</div>
+
+
+						<div class="col"><!-- HAMBURGER (mobile) -->
+							<button class="hamburger">
+
+								<svg class="icon-open" width="32" height="18" viewBox="0 0 32 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<rect width="32" height="2" fill="#271707"/>
+									<rect width="32" height="2" transform="translate(0 8)" fill="#271707"/>
+									<rect width="32" height="2" transform="translate(0 16)" fill="#271707"/>
 								</svg>
-							</div><!-- hamburger menu ends -->
 
-						</div><!-- col ends -->
+								<!-- CLOSE X BUTTON -->
+								<svg class="icon-close" width="32" height="33" viewBox="0 0 32 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<rect width="32" height="2" transform="translate(4 27.0208) rotate(-45)" fill="#FFFFFF"/>
+									<rect width="32" height="2" transform="translate(5 4.02081) rotate(45)" fill="#FFFFFF"/>
+								</svg>
 
-					</div><!-- row ends --> 
+							</button>
+						</div><!-- HAMBURGER ENDS -->
+	
 
-				</div><!-- container ends -->
-				
-			</nav>	
+					</div><!-- ROW ENDS -->
+
+				</div><!-- CONTAINER ENDS -->
+
+			</nav>
+
 		</header>
 
 
-		<!-- HERO SECTION -->
-		<section>
-			
-			<div class="container"> 
-				
-				<div class="col col-lg-12"> 
-					<h1>about us</h1>
+			<!-- HERO SECTION -->
+			<section class="hero">
+				<img src="images/studio-shelves.webp" alt="Shelves of unpainted ceramic pieces at Crankpots Ceramic Studio" class="hero-img u-img-cover">
 
-					<img src="images/about-image.jpg" style="width:100%">
+				<div class="hero-box"><!-- INTRO -->
+					<h1>Edmonton’s best paint-your-own ceramics studio!</h1>
+					<p>Walk-ins are welcomed and no experience needed! Whether you're spending time together to celebrate or simply getting creative, everyone is welcome to make something special in our studio. We also offer gift certificates, in-studio pottery painting parties, and off-site classes at schools, churches, offices, and more.</p>
 				</div>
+			</section><!-- HERO SECTION ENDS -->
 
-			</div>	
 
-		</section>
-			
+			<!-- HOW IT WORKS SECTION -->
+			<section class="section">
+				<div class="container"><!-- CONTAINER -->
 
-		<!-- OUR STORY SECTION -->
-		<section class="background-gold">
+					<div class="row row-justify-between row-align-end"><!-- ROW -->
 
-			<div class="container">	<!-- CONTAINER -->
+						<div class="col col-lg-9 col-sm-12">
+							<h2>Welcome to Crankpots Studio, Here’s how it works:</h2>
+							<p class="subheading">Walk-ins are always welcomed, based on availability. For all ages and artistic abilities.</p>
+						</div>
 
-				<div class="row row-align-center"><!-- ROW -->
-					
-					<div class="col col-lg-8">
-						<h2>our story</h2>
-						<p>Rise Coffee began as a pop-up espresso cart in 2016, run by Jenny & Mark who believed mornings deserved better. What started with a borrowed machine and a handful of regulars has grown into a community hub where great coffee meets genuine connection. We’ve stayed true to our roots: small-batch roasting, a love for craft, and a commitment to keeping coffee approachable.</p>	
-					</div>	
+						<div class="col col-lg-3 col-sm-12 u-text-right">
+							<a href="pricing.html" class="button">View Full Pricing</a>
+						</div>
+
+					</div><!-- ROW ENDS -->
+
+
+					<div class="line"></div><!-- teal line under the header -->
+
+
+					<!-- ordered list is used because the three pottery painting steps follow a certain order -->
+					<ol class="row u-list-row u-mb-50">
 						
-				<!-- IMAGE CONTAINER -->
+						<li class="col col-lg-4 col-sm-12"><!-- STEP 1 -->
 							
-					<div class="col col-lg-4">
-						<img src="images/ourstory-image.jpg" style="width:100%">
+							<div class="step">
+								<img src="images/num-1.svg" alt="Step 1" class="step-number">
+								<div>
+									<h3>Choose A Ceramic Piece</h3>
+									<p>Browse the studio’s shelves and pick something that speaks to you.</p>
+								</div>
+							</div>
+
+						</li><!-- STEP 1 ENDS-->
+
+						<li class="col col-lg-4 col-sm-12"><!-- STEP 2 -->
+							
+							<div class="step">
+								<img src="images/num-2.svg" alt="Step 2" class="step-number">
+								<div>
+									<h3>Paint & Design Away</h3>
+									<p>Settle into a table, grab some brushes and underglazes to paint your custom design.</p>
+								</div>
+							</div>
+
+						</li><!-- STEP 2 ENDS-->
+
+						<li class="col col-lg-4 col-sm-12"><!-- STEP 3 -->
+							
+							<div class="step">
+								<img src="images/num-3.svg" alt="Step 3" class="step-number">
+								<div>
+									<h3>Leave it to Be Fired</h3>
+									<p>Leave your finished piece with our staff to be glazed and fired, we’ll text or email you when it’s ready!</p>
+								</div>
+							</div>
+						
+						</li><!-- STEP 3 ENDS-->
+
+					</ol><!-- STEP LIST ENDS-->
+
+
+					<h3 class="u-mb-25">Pricing Overview:</h3>
+
+					<div class="fees-box"><!-- FEES -->	
+						<div class="fee"><!-- FEE 1 -->							
+							<div>
+								<h3>Daily Studio Fee</h3>
+								<p>$5 – $10 covers all paints, tools, and workspace. Look out for weekday promos for no studio fee!</p>
+							</div>
+
+							<img src="images/icons-studio.svg" alt="paint palette and brush icons" width="144">
+
+						</div><!-- FEE 1 END-->	
+
+
+						<img src="images/plus.svg" alt="plus" class="fee-sign">
+
+
+						<div class="fee"><!-- FEE 2 -->	
+							<div>
+								<h3>Ceramic Piece(s)</h3>
+								<p>Prices vary by ceramic piece, most pieces are in the $18 – $28 range.</p>
+							</div>
+
+							<img src="images/icons-ceramic.svg" alt="bowl, mug, and pot ceramic icons" width="235">
+
+						</div><!-- FEE 2 END-->	
+
+
+						<img src="images/plus.svg" alt="plus" class="fee-sign">
+
+
+						<div class="fee"><!-- FEE 3 -->	
+							<div>
+								<h3>Glazing & Firing Fee</h3>
+								<p>$3 per piece finishing fee covers glazing and kiln-firing process.</p>
+							</div>
+							
+							<img src="images/icons-glaze.svg" alt="" width="140">
+						
+						</div><!-- FEE 3 END-->	
+					</div><!-- FEES BOX END-->	
+
+				</div><!-- CONTAINER ENDS -->
+			</section>
+
+
+			<!-- EXPLORE SECTION -->
+			<section class="section">
+				<div class="container"><!-- CONTAINER -->
+
+					<div class="row u-mb-50">
+						<div class="col col-lg-12 col-sm-12">
+							<h2>Explore What We Offer</h2>
+							<p class="subheading">Paint a piece on your own, bring a group, or join a special night out.</p>
+						</div>
 					</div>
 
-				</div><!-- ROW ENDS -->		
+					<div class="row"><!-- ROW -->
+
+						<!-- CARD 1 -->
+						<div class="col col-lg-4 col-sm-12">
+							
+							<div class="card">
+								<div class="frame frame-square">
+									<img src="images/pottery-painting.webp" alt="Two painted frog mugs, one in progress and one finished">
+								</div>	
+
+								<h3>Pottery Painting</h3>
+								<p>Pick a piece, paint away with unlimited studio time, and we’ll glaze and fire it. No experience needed.</p>
+								<a href="pricing.html" class="text-link">See Pricing ⇒</a>
+							</div>
+						
+						</div><!-- CARD 1 ENDS -->
+
+
+						<!-- CARD 2 -->
+						<div class="col col-lg-4 col-sm-12">
+							
+							<div class="card">								
+								<div class="frame frame-square">
+									<img class="u-img-cover" src="images/parties-groups.webp" alt="Plates painted with handprints by a group, above shelves of ceramics">
+								</div>
+
+								<h3>Parties and Groups</h3>
+								<p>Birthdays, stagettes, team events, school visits, and fundraisers for any group size.</p>
+								<a href="parties-groups.html" class="text-link">Plan A Party ⇒</a>
+							</div>
+						
+						</div><!-- CARD 2 ENDS -->
+
+
+						<!-- CARD 3 -->
+						<div class="col col-lg-4 col-sm-12">
+							
+							<div class="card">
+								<div class="frame frame-square">
+									<img class="u-img-cover" src="images/special-events.webp" alt="Two guests holding up plates they painted at a studio event">
+								</div>
+
+								<h3>Special Events</h3>
+								<p>Featuring: Ladies’ nights, date nights, and seasonal events at the studio. Follow our social medias to stay updated.</p>
+								<a href="visit-us.html" class="text-link">Visit Us ⇒</a>
+							</div>
+						</div><!-- CARD 3 ENDS -->
+
+					</div><!-- ROW ENDS -->
 				
-			</div> <!-- container ends -->
-		</section>
-
-
-		<!-- OUR VALUES SECTION -->
-		<section>
-				
-			<div class="container"><!-- CONTAINER -->
-
-				<div class="u-text-center">
-
-					<h2>our values</h2>
-
-					<div class="row row-align-center"><!-- ROW -->
-
-							<!-- Value 1 -->
-							<div class="col col-lg-4">
-								<img src="images/community.svg" style="width: 100px">			
-								<h3>community first</h3>
-								<p>Coffee is more than a drink; it’s a way to bring people together.</p>
-							</div>
-
-							<!-- Value 2 -->
-							<div class="col col-lg-4">
-								<img src="images/heart.svg" style="width: 100px">			
-								<h3>care over pretension</h3>
-								<p>We source responsibly and roast with care, but keep the vibe laid-back and welcoming.</p>
-							</div>
-
-							<!-- Value 3 -->
-							<div class="col col-lg-4">
-								<img src="images/leaf.svg" style="width: 100px">			
-								<h3>sustainability always</h3>
-								<p>From cups to direct-trade partnerships, we believe every choice matters.</p>
-							</div>
-
-					</div>	<!-- ROW ENDS -->
-				</div>
-
-			</div><!-- container ends -->
-		</section>
-
-
-		<!-- EVENTS AT RISE SECTION -->
-		<section>
+				</div><!-- CONTAINER ENDS -->
 			
-			<div class="container">
-	
-				<div class="row row-align-center"><!-- ROW -->
+			</section>
 
-				<!-- IMAGE CONTAINER -->
-					<div class="col col-lg-6">
-						<img src="images/events-image.jpg" style="width:100%">
+
+			<!-- VISIT OUR STUDIO SECTION -->
+			<section class="section">
+				<div class="container"><!-- CONTAINER -->
+
+					<div class="box-outline visit-box"><!-- BOX -->
+						<div class="row row-align-center"><!-- ROW -->
+
+							<div class="col col-lg-5 col-sm-12"><!-- TEXT COL -->
+								<h2 class="u-text-brown u-mb-25">Visit Our Studio</h2>
+
+								<h3>Studio & Shop</h3>
+								<p>Reservations and walk-ins welcomed.<br>We are located at: <strong class="font-extrabold">10702 Whyte Ave NW, Edmonton, AB T6E 6P4</strong></p>
+
+								<h3>Connect With Us</h3>
+								<p>Call <strong class="font-extrabold">780-414-1005</strong>, to book a table or reserve a spot ahead of time. For further inquiries email: <strong class="font-extrabold">crankpots@gmail.com</strong></p>
+
+								<h3>Hours</h3>
+								<p class="u-mb-0">On statutory holidays, we usually operate on Sunday hours. Check our website or social media for updates before visiting.</p>
+								<ul class="u-list-none hours-list">
+									<li><span class="day">Monday to Friday</span><span class="time">10am - 9pm</span></li>
+									<li><span class="day">Saturday</span><span class="time">10am - 6pm</span></li>
+									<li><span class="day">Sunday</span><span class="time">12pm - 5pm</span></li>
+								</ul>
+							</div><!-- TEXT COL ENDS -->
+
+							<div class="col col-lg-7 col-sm-12"><!-- MAP COL -->
+								<div class="map">
+									<img src="images/map.webp" alt="Map showing Crankpots at 10702 Whyte Avenue NW in Old Strathcona, Edmonton" class="u-img-cover">
+								</div>
+							</div><!-- MAP COL ENDS -->
+
+
+						</div><!-- ROW ENDS -->
+
+					</div><!-- BOX ENDS -->
+
+				</div><!-- CONTAINER ENDS -->
+
+			</section>
+
+
+			<!-- MADE AT CRANKPOTS SECTION -->
+			<section class="section section-pb-lg">
+				<div class="container"><!-- CONTAINER -->
+
+					<div class="row u-mb-50">
+						<div class="col col-lg-12 col-sm-12">
+							<h2>Made at Crankpots</h2>
+							<p class="subheading">A collection of our favourite creations painted by guests at Crankpots!</p>
+						</div>
 					</div>
 
-					<div class="col col-lg-6">
-						<h2>events at rise</h2>
-						<p>Looking for a space with good energy (and even better coffee)? Our café is available for community gatherings, art shows, live music, workshops, and private events. Whether you’re planning an intimate reading or a lively launch party, we’ve got the space — and, of course, the coffee.</p>
-						<a class="button" href="contact.html">Inquire Now</a>
+					<div class="row">
+						<div class="col col-lg-3 col-sm-12">
+							<div class="frame frame-md frame-vertical">
+								<img class="u-img-cover" src="images/made-1.webp" alt="Painted turtle figurine">
+							</div>
+						</div>
+						<div class="col col-lg-3 col-sm-12">
+							<div class="frame frame-md frame-vertical">
+								<img class="u-img-cover" src="images/made-2.webp" alt="Colourful painted plate held up by a guest">
+							</div>
+						</div>
+						<div class="col col-lg-3 col-sm-12">
+							<div class="frame frame-md frame-vertical">
+								<img class="u-img-cover" src="images/made-3.webp" alt="Plate painted with a checkered pattern">
+							</div>
+						</div>
+						<div class="col col-lg-3 col-sm-12">
+							<div class="frame frame-md frame-vertical">
+								<img class="u-img-cover" src="images/made-4.webp" alt="Painted fish dish held in a hand">
+							</div>
+						</div>
 					</div>
 
-				</div><!-- ROW ENDS -->
+				</div><!-- CONTAINER ENDS -->
 
-			</div><!-- container ends -->
-		</section>
+			</section>
 
-
-		<!-- MORE THAN A CAFE SECTION -->
-		<section class="background-gold">
-			
-			<div class="container"><!-- CONTAINER -->
-				
-				<div class="row row-align-center"><!-- ROW -->
-
-					<div class="col col-lg-6">
-						<h2>more than a cafe</h2>
-						<p>We’re proud to support local artists, host open mic nights, and partner with neighborhood nonprofits. When you visit Rise Coffee, you’re not just grabbing a latte — you’re plugging into a space that celebrates creativity, connection, and community.</p>
-					</div>	
-
-					<!-- IMAGE CONTAINER -->
-						<div class="col col-lg-6">
-							<img src="images/morethan-image.jpg" style="width:100%">
-						</div>		
-
-				</div><!-- ROW ENDS -->		
-
-
-			</div><!-- container ends -->
-		</section>
-
-
-		<!-- TESTIMONIALS SECTION -->
-		<section class="background-maroon">
-				
-			<div class="container"><!-- CONTAINER -->
-
-				<div class="u-text-center">
-					<img src="images/rise-icon-2.svg" style="width: 100px">
-					<h2 style="color: #ffffff;">what our regulars are saying...</h2>
-					<p class="quote">“The best latte I’ve had in the city. Period.”</p>
-					<p class="speaker">— SARAH J.</p>
-				</div>	
-
-			</div><!-- container ends -->
-		</section>
 
 
 		<!-- FOOTER -->
-		
 		<footer>
 
 			<div class="container"><!-- CONTAINER -->
 
-				<div class="row"><!-- ROW -->	
+				<div class="row"><!-- ROW -->
 
-					<div class="col col-lg-6 col-sm-12 footer-copyright"><!-- COLUMN 1 -->
-						
-						<div class="footer-left"><!-- FOOTER LEFT WRAP -->
-
-							<!-- LOGO -->
-							<a class="footer-logo" href="index.html"><img src="images/rise-logo.svg" style="width:160px;"></a>
-								
-								<div class="copyright"><!-- COPYRIGHT -->
-									<p class="u-text-xs">© 2025 Rise Coffee</p>
-										<a href="#" class="u-text-xs">Privacy Policy</a>
-										<a href="#" class="u-text-xs">Terms</a>
-								</div><!-- copyright ends -->
-
-						</div><!-- footer left ends -->		
-					</div><!-- column ends -->
+					<div class="col col-lg-6 col-sm-12"><!-- COLUMN 1 -->
+						<p class="footer-name">CRANKPOTS <span>Ceramic Studio</span></p>
+						<p>Follow us to stay up to date!</p>
+						<img src="images/media-icons.svg" alt="Facebook and Instagram" width="195">
+					</div>
 
 
-					<!-- GET IN TOUCH -->
-					<div class="col col-lg-3 col-sm-12 footer-contact"><!-- COLUMN 2 -->
-						<h3 class="u-text-white">Get in Touch</h3>
-							
-							<!-- PHONE -->
-							<div class="contact-items">
-								<img src="images/phone.svg" style="width: 16px">
-								<p class="u-text-small">780-939-5224</p>
-							</div>
-							
-							<!-- WEBSITE -->	
-							<div class="contact-items">
-								<img src="images/mail.svg" style="width: 16px">
-								<p class="u-text-small">hello@risecoffee.com</p>
-							</div>	
-
-							<!-- LOCATION -->
-							<div class="contact-items">
-								<img src="images/location.svg" style="width: 16px">
-								<p class="u-text-small">304 Main St<br>Wellington, ON  K0K 3L0</p>
-							</div>
-								
-					</div><!-- column ends -->
+					<div class="col col-lg-3 col-sm-12"><!-- COLUMN 2 -->
+						<h2 class="footer-heading">Contact</h2>
+						<p>780-414-1005</p>
+						<p>crankpots@gmail.com</p>
+						<h2 class="footer-heading">Location</h2>
+						<p>10702 Whyte Ave NW, Edmonton, AB T6E 6P4</p>
+					</div>
 
 
 					<!-- HOURS -->
-					<div class="col col-lg-3 col-sm-12 hours"><!-- COLUMN 3 -->
-						<h3 class="u-text-white">Hours</h3>
-						<ul class="hours u-text-small">
-							<div>
-								<li>Monday</li>
-								<li>Tuesday</li>
-								<li>Wednesday</li>
-								<li>Thursday </li>
-								<li>Friday</li>
-								<li>Saturday</li>
-								<li>Sunday</li>	
-							</div>	
+					<div class="col col-lg-3 col-sm-12"><!-- COLUMN 3 -->
+						<h2 class="footer-heading">Hours</h2>
+						<ul class="u-list-none footer-hours">
+							<li><span class="day">Monday</span><span class="time">10am - 9pm</span></li>
+							<li><span class="day">Tuesday</span><span class="time">10am - 9pm</span></li>
+							<li><span class="day">Wednesday</span><span class="time">10am - 9pm</span></li>
+							<li><span class="day">Thursday</span><span class="time">10am - 9pm</span></li>
+							<li><span class="day">Friday</span><span class="time">10am - 9pm</span></li>
+							<li><span class="day">Saturday</span><span class="time">10am - 6pm</span></li>
+							<li><span class="day">Sunday</span><span class="time">12pm - 5pm</span></li>
+						</ul>
+					</div>
 
-							<div class="u-text-bold">
-								<li>10am – 9pm</li>
-								<li>10am – 9pm</li>
-								<li>10am – 9pm</li>
-								<li>10am – 9pm</li>
-								<li>10am – 9pm</li>
-								<li>10am – 9pm</li>
-								<li>10am – 6pm</li>
-								<li>12am – 5pm</li>
-							</div>
-					
-			  			</ul>
+				</div><!-- ROW ENDS -->
 
-					</div><!-- column ends -->
-
-
-				</div><!-- row ends -->			
-
-
-			</div><!-- container ends -->
+			</div><!-- CONTAINER ENDS -->
 
 		</footer>
+		
 
 	</div><!-- CLOSE PAGE WRAPPER -->
 
 
+<script src="js/script.js"></script>
+
 </body>
 </html>
-
